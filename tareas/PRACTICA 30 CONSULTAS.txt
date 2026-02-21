@@ -1,0 +1,141 @@
+---------------------------------------------------------------------
+-- BASE DEDATOS GASEOSAS 					   --
+-- RESOLVER CADA CONSULTA UTILIZANDO CONSULTAS EXTERNAS E INTERNAS --
+-- UTILIZAR FUNCIONES 						   --
+-- -- APELLIDOS Y NOMBRES: 
+-- -- CODIGO ALUMNO: 
+---------------------------------------------------------------------
+
+
+1. Mostar cantidad de productos vendidos (número de botellas)por tipo de producto, en los meses de verano(enero-marzo)de todos los años.
+
+   Año |Tipo Producto  | Cantidad Productos
+   ----------------------------------------------------------
+       |               |
+
+
+2. Cuantas Inka Kola se vendieron en el año 2006 
+
+
+
+3. Distribuidoras que compraron en el año 2006 y a que provincia pertenecen
+
+
+
+4. En que año y cuanto fue la mayor de venta generada. 
+      Año | Venta Total
+   -----------------  
+       |   
+
+5. Distribuidoras a las que no se le realizo ventas
+
+
+
+6. Distribuidoras que no compraron en el año 2006
+
+
+7. Mostrar que provincia y cuanto ha generado en total de ventas (S/.) en los meses de diciembre mostrar solo la mejor provincia.
+
+   Provincia | Total venta S/.
+   ----------------------------------
+             |
+
+8. Mostrar el monto Total de las Ventas(precio*cantidad) de los meses de verano (enero-marzo) agrupados por año.
+
+   Total de venta  |  Año
+   -----------------------------
+                   |
+
+9. Mostrarla cantidad de productos (número de botellas) vendidos en los meses de verano (enero-marzo) agrupados por año.
+
+   Cantidad de productos  |  Año
+   ------------------------------------------
+                          |
+
+10. Mostrar la utilidad (cantidad*precio-cantidad*costo)generada por las ventas realizadas en los meses de verano (enero-marzo) agrupados por año.
+
+    Utilidad  |  Año
+   ---------------------------
+              |
+
+11. Listar cuanto perdió la empresa por distribuir gaseosas de envase plástico (descartable) por año, considerar  cada botella descartable tiene un costo de S/.0.20
+    Años | Perdida
+    -------------------
+         |  
+
+12. Mostar en que año se obtuvo la máxima utilidad (cantidad*precio-cantidad*costo)
+  Máxima Utilidad | Año 
+  -------------------------------
+                  |   
+
+13. La distribuidora a la que se genero la mayor venta entre los años 2004 al 2006
+      Distribuidora ! Total Venta  !  id_venta ! Año
+ ----------------------------------------------------------
+                    !              !           !           
+
+14. Mostrar el monto de las utilidades generadas por año (precio*cantidad-costo*cantidad) en forma descendente por utilidad
+   Utilidades  !  Años  
+   -------------------------
+               ! 
+
+15. Utilidad (precio*cantidad-costo*cantidad) generada por distribuidora desde el año 2002 hasta el año 2006
+    Distribuidora | Utilidad
+    ----------------------------------
+                  |
+
+16. Cuantas Inka Kola han sido vendidas desde el año 2005 hasta el 2006 a la provincia de Huacho y por separado a la provincia de Barranca. 
+    Cantidad de Inka Kola  |    Provincia 
+    -----------------------------------------------------
+                           |
+
+17. Mostrar en que año se obtuvo la mejor cantidad de ventas pertenecientes la distribuidora a la provincia de Huacho.
+    Año  |  Cantidad de Ventas  |  Provincia 
+     -----------------------------------------------------
+         |                      |
+
+
+18. Listar cuanto perdio la empresa por distribuir gaseosas de envase plástico (descartable) por año, considerar cada botella descartable tiene un costo de S/.0.20
+    Años | Perdida
+    --------------
+         |       
+
+19. Mostrar el total de ventas de las distribuidoras de la provincia de huacho en los años 2005 y 2006 
+    Total Venta | Años | Provincia
+   -------------------------------
+                |      |
+
+20. Mostrar la distribuidora mas antigua de ingreso a la base de datos y a que distrito pertenece 
+   Distribuidora | Año de ingreso | Antiguedad | distrito
+   ------------------------------------------------------ 
+                 |                |            | 
+
+21. Cuanto se cobro por total de IGV en los diferentes años, igv=total*0.19, solo de los comprobantes tipo factura 
+   
+    Años | Total IGV
+    ----------------
+         |          
+
+22. Listar años y sus promedios de ventas realizadas 
+    Año | Promedio de venta
+   ------------------------
+       |
+              
+23. La mejor venta por año y a que distribuidora fue realizada 
+   Distribuidora | Venta |  Años
+   --------------------------------
+                 |       |
+
+24. Cuantas Cola Coca se vendieron en la navidad (24 y 25 de diciembre) del año 2005 y 2006 
+
+25. La distribuidora mas antigua y el dia, mes y año que ingreso.
+
+26. Cuales son las distribuidoras sin ninguna compra de la provincia se Huacho
+
+27. Cual es la distribuidora que realizo la mejor compra en el mes de julio en todos los años
+
+28. Cual es la distribuidora con la mayor cantidad de inka kolas compradas
+
+29. Cuantas botellas de vidrio inka kola se vendieron en los meses de verano desde el año 2000 al 2006
+
+30. Cuantas botellas de plástico coca cola se vendieron en el mes de navidad desde al año 2000 al 2006
+
